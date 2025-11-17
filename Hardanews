@@ -1,0 +1,181 @@
+doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>hardanews47 — Creator & Developer</title>
+<meta name="description" content="Short line about hardanews47 — developer, designer, maker." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0f1724; --card: rgba(255,255,255,0.06); --glass: rgba(255,255,255,0.06);
+    --accent1: linear-gradient(120deg,#7b2ff7,#2ac7ff);
+    color-scheme: dark;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background: radial-gradient(1200px 400px at 10% 10%, rgba(122,45,255,0.12), transparent),
+                radial-gradient(1000px 350px at 90% 90%, rgba(42,199,255,0.06), transparent),
+                var(--bg);
+    color:#e6eef8;
+    -webkit-font-smoothing:antialiased;
+    padding:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .card{
+    width:100%;
+    max-width:980px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius:16px;
+    padding:36px;
+    box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+    backdrop-filter: blur(8px) saturate(120%);
+    border: 1px solid rgba(255,255,255,0.04);
+  }
+  header{display:flex;gap:16px;align-items:center;justify-content:space-between}
+  .brand{display:flex;gap:16px;align-items:center}
+  .logo{
+    width:56px;height:56px;border-radius:12px;
+    background: conic-gradient(from 210deg,#7b2ff7,#2ac7ff);
+    display:grid;place-items:center;font-weight:800;color:#031129;font-size:20px;
+    box-shadow: 0 6px 18px rgba(43,18,77,0.28);
+  }
+  h1{font-size:34px;line-height:1.02;margin-bottom:8px}
+  p.lead{opacity:.85;margin-bottom:18px}
+  .hero{
+    display:grid;
+    grid-template-columns: 1fr 360px;
+    gap:28px;
+    align-items:start;
+    margin-top:18px;
+  }
+  .about{
+    padding-right:8px;
+  }
+  .buttons{display:flex;gap:12px;margin-top:16px}
+  .btn{
+    padding:10px 14px;border-radius:10px;border:0;font-weight:600;cursor:pointer;background:linear-gradient(90deg,#2ac7ff,#7b2ff7);
+    color:#031129;
+    box-shadow: 0 8px 20px rgba(43,18,77,0.12);
+  }
+  .projects{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+  .proj{
+    display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border:1px solid rgba(255,255,255,0.03)
+  }
+  .right{
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius:12px;padding:16px;height:100%;
+  }
+  .avatar{
+    width:100%;height:220px;border-radius:10px;background:
+      linear-gradient(135deg, rgba(123,47,247,0.12), rgba(42,199,255,0.08));
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;color:#eaf6ff;
+  }
+  form{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+  input,textarea{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:8px;color:inherit}
+  .meta{opacity:.7;font-size:13px;margin-top:10px}
+  footer{margin-top:20px;text-align:center;opacity:.6;font-size:13px}
+  /* small screens */
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr;gap:16px}
+    .right{order:2}
+  }
+  /* small cool cursor */
+  .follower{position:fixed;pointer-events:none;width:16px;height:16px;border-radius:50%;transform:translate(-50%,-50%);z-index:9999;border:2px solid rgba(255,255,255,0.25)}
+</style>
+</head>
+<body>
+<div class="card">
+  <header>
+    <div class="brand">
+      <div class="logo">H47</div>
+      <div>
+        <div style="font-size:13px;opacity:.8">Hello, I am</div>
+        <div style="font-weight:800">hardanews47</div>
+      </div>
+    </div>
+    <nav style="display:flex;gap:12px">
+      <a href="#projects" style="text-decoration:none;color:inherit;opacity:.9">Projects</a>
+      <a href="#contact" style="text-decoration:none;color:inherit;opacity:.9">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="about">
+      <h1>Designer • Developer • Maker</h1>
+      <p class="lead">I build beautiful, fast websites and small products. I like clean interfaces, good performance, and small surprises.</p>
+      <div class="buttons">
+        <button class="btn" onclick="scrollToDoc()">View Work</button>
+        <a class="btn" href="#contact" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center">Hire / Contact</a>
+      </div>
+
+      <div id="projects" class="projects">
+        <div class="proj">
+          <div>
+            <div style="font-weight:700">Project One</div>
+            <div style="opacity:.75;font-size:13px">Short one-liner about this project</div>
+          </div>
+          <div style="font-size:13px;opacity:.85">Demo →</div>
+        </div>
+
+        <div class="proj">
+          <div>
+            <div style="font-weight:700">Project Two</div>
+            <div style="opacity:.75;font-size:13px">Short one-liner about this project</div>
+          </div>
+          <div style="font-size:13px;opacity:.85">Code →</div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="right">
+      <div class="avatar">Your Photo / SVG</div>
+
+      <div id="contact" style="margin-top:12px">
+        <h3 style="margin-bottom:6px">Contact</h3>
+        <form action="https://formspree.io/f/yourformid" method="POST">
+          <input name="name" placeholder="Your name" required />
+          <input name="_replyto" type="email" placeholder="Your email" required />
+          <textarea name="message" rows="3" placeholder="Message"></textarea>
+          <button class="btn" type="submit">Send</button>
+        </form>
+        <div class="meta">Or email: <span style="opacity:.9">hardanews47@example.com</span></div>
+      </div>
+    </aside>
+  </section>
+
+  <footer>© <span id="year"></span> hardanews47 — Built with ❤️</footer>
+</div>
+
+<div class="follower" id="f"></div>
+
+<script>
+  // year
+  document.getElementById('year').innerText = new Date().getFullYear();
+  // scroll
+  function scrollToDoc(){ document.getElementById('projects').scrollIntoView({behavior:'smooth'}); }
+  // small cursor follower
+  const f = document.getElementById('f');
+  window.addEventListener('mousemove', (e)=> {
+    f.style.left = e.clientX + 'px';
+    f.style.top = e.clientY + 'px';
+  });
+  // lightweight fade-in on scroll
+  const obs = new IntersectionObserver((entries)=>{
+    entries.forEach(ent=>{
+      if(ent.isIntersecting) ent.target.style.transform='translateY(0)', ent.target.style.opacity=1;
+    });
+  }, {threshold:0.12});
+  document.querySelectorAll('.proj, .avatar, header').forEach(el=>{
+    el.style.opacity=0; el.style.transform='translateY(10px)'; el.style.transition='all .7s ease';
+    obs.observe(el);
+  });
+</script>
+</body>
+</html>
